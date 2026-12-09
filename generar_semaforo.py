@@ -277,9 +277,9 @@ def main():
         html = ('<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n'
                 '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
                 '<style>html{-webkit-text-size-adjust:100%;text-size-adjust:100%}body{margin:0}[hidden]{display:none!important}</style>\n'
-                '<link rel="icon" type="image/svg+xml" href="icono.svg">\n'
-                '<link rel="apple-touch-icon" href="icono-180.png">\n'
-                '<link rel="manifest" href="manifest.webmanifest">\n'
+                '<link rel="icon" type="image/svg+xml" href="icono.svg?v=2">\n'
+                '<link rel="apple-touch-icon" href="icono-180.png?v=2">\n'
+                '<link rel="manifest" href="manifest.webmanifest?v=2">\n'
                 '<meta name="theme-color" content="#0f4c5c">\n'
                 '<meta name="apple-mobile-web-app-title" content="Semáforo CESAC 21">\n'
                 '</head>\n<body>\n' + html + '\n</body>\n</html>\n')
