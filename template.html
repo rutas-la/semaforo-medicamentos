@@ -91,7 +91,7 @@ h1{font-family:var(--f-display);font-weight:700;font-size:clamp(1.7rem,5vw,2.3re
   <header>
     <p class="eyebrow">Farmacia CESAC 21</p>
     <h1>Disponibilidad de medicamentos</h1>
-    <p class="sub">Consultá la disponibilidad antes de prescribir. Escribí el nombre genérico y elegilo de la lista: podés tener hasta 6 consultas a la vista.</p>
+    <p class="sub">Antes de venir a retirar tu medicación, fijate si la tenemos. Escribí el nombre del medicamento que figura en tu receta y elegilo de la lista: podés guardar hasta 6 consultas.</p>
     <p class="stamp" id="stamp"></p>
   </header>
 
@@ -116,12 +116,12 @@ h1{font-family:var(--f-display);font-weight:700;font-size:clamp(1.7rem,5vw,2.3re
   <section class="guide">
     <h2>Qué significa cada color</h2>
     <dl>
-      <dt><span class="dot d-v"></span></dt><dd><b>Disponible.</b> Hay stock suficiente para los próximos días.</dd>
-      <dt><span class="dot d-a"></span></dt><dd><b>Stock bajo.</b> Quedan pocas unidades y puede agotarse en los próximos días.</dd>
-      <dt><span class="dot d-r"></span></dt><dd><b>Sin stock.</b> No hay, o lo que queda no alcanza para un tratamiento completo. Considerá una alternativa del vademécum.</dd>
-      <dt><span class="dot d-g"></span></dt><dd><b>Sin disponibilidad actual.</b> Está en el vademécum de Nivel 1 pero no hay en este momento ni tuvo entregas recientes.</dd>
+      <dt><span class="dot d-v"></span></dt><dd><b>Disponible.</b> Lo tenemos. Podés venir a retirarlo con tu receta.</dd>
+      <dt><span class="dot d-a"></span></dt><dd><b>Quedan pocas unidades.</b> Lo tenemos, pero puede agotarse en los próximos días. Te conviene venir pronto.</dd>
+      <dt><span class="dot d-r"></span></dt><dd><b>Sin stock.</b> En este momento no lo tenemos. Consultá con tu médico o médica si hay otra opción.</dd>
+      <dt><span class="dot d-g"></span></dt><dd><b>Sin disponibilidad actual.</b> Es un medicamento de los Centros de Salud, pero hace tiempo que no lo recibimos.</dd>
     </dl>
-    <p class="note">Información para profesionales prescriptores del CESAC 21. El stock puede cambiar durante el día; ante dudas, consultá con la farmacia.</p>
+    <p class="note">La disponibilidad puede cambiar durante el día. Para retirar tu medicación necesitás la receta. Ante cualquier duda, preguntá en la ventanilla de la farmacia.</p>
   </section>
 </div>
 
@@ -183,8 +183,8 @@ h1{font-family:var(--f-display);font-weight:700;font-size:clamp(1.7rem,5vw,2.3re
     if(t.length<MINCH){sug.hidden=true;hint.className='hint';hint.hidden=t.length===0;hint.textContent='Escribí al menos '+MINCH+' letras.';return}
     var res=items.filter(function(i){return i._k.indexOf(t)>-1}).slice(0,MAXSUG);
     if(!res.length){sug.hidden=true;hint.hidden=false;hint.className='hint fuera';hint.textContent='';
-      var t1=document.createElement('strong');t1.textContent='Medicamento fuera del vademécum de Atención Primaria de la Salud';
-      var t2=document.createElement('span');t2.textContent='"'+q.value.trim()+'" no está en el listado de medicamentos de los Centros de Salud (Nivel 1). Revisá que esté bien escrito y usá el nombre genérico (la droga), no la marca.';
+      var t1=document.createElement('strong');t1.textContent='Este medicamento no se entrega en los Centros de Salud';
+      var t2=document.createElement('span');t2.textContent='"'+q.value.trim()+'" no está en el listado de medicamentos de los Centros de Salud. Revisá que esté bien escrito y buscá por el nombre de la droga que figura en la receta, no por la marca. Si es correcto, consultá con tu médico o médica.';
       hint.appendChild(t1);hint.appendChild(t2);return}
     hint.className='hint';
     hint.hidden=true;
