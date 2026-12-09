@@ -277,6 +277,11 @@ def main():
         html = ('<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n'
                 '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
                 '<style>html{-webkit-text-size-adjust:100%;text-size-adjust:100%}body{margin:0}[hidden]{display:none!important}</style>\n'
+                '<link rel="icon" type="image/svg+xml" href="icono.svg">\n'
+                '<link rel="apple-touch-icon" href="icono-180.png">\n'
+                '<link rel="manifest" href="manifest.webmanifest">\n'
+                '<meta name="theme-color" content="#0f4c5c">\n'
+                '<meta name="apple-mobile-web-app-title" content="Semáforo CESAC 21">\n'
                 '</head>\n<body>\n' + html + '\n</body>\n</html>\n')
     Path(a.salida).write_text(html, encoding="utf-8")
     c = {k: sum(1 for i in items if i["e"] == k) for k in "vargs"}
