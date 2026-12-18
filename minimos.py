@@ -9,6 +9,8 @@ def _n(s):
 
 # nombre del vademécum (o el comienzo del nombre) -> mínimo
 MINIMOS = {
+    # dispositivos: una unidad alcanza para entregar
+    "Aerocámara tipo aerospacer": 1,
     # antibióticos: un tratamiento completo
     "Amoxicilina 500 mg comprimido": 21,
     "Amoxicilina 1000 mg comprimido": 14,
